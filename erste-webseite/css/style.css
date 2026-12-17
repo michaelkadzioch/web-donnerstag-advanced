@@ -1,0 +1,23 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #3c3c3c;
+    color: white;
+}
+
+h1 {
+    color: crimson;
+    font-size: 50px;
+    margin: 20px;
+}
+
+div {
+    margin: 50px;
+    padding: 20px;
+    border: 2px solid yellow;
+    color: lime;
+}
