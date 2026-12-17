@@ -1,0 +1,17 @@
+# gitignore
+# Alles in der Datei wird von git ignoriert
+
+# ignored paths
+/tmp
+/temp
+/images
+
+# ignored files
+*.bak
+*.tmp
+*.jpg
+*.jpeg
+*.png
+
+# vscode
+*.code-workspace
