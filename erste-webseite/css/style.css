@@ -1,3 +1,12 @@
+:root {
+    --global-bg-color: #3c3c3c;
+    --global-fg-color: white;
+    --global-margin: 20px;
+    --global-padding: 10px;
+    --global-radius: 12px;
+}
+
+
 * {
     box-sizing: border-box;
 }
@@ -5,19 +14,23 @@
 body {
     margin: 0;
     padding: 0;
-    background-color: #3c3c3c;
-    color: white;
+    background-color: var(--global-bg-color);
+    color: var(--global-fg-color);
 }
 
 h1 {
     color: crimson;
-    font-size: 50px;
-    margin: 20px;
+    margin: var(--global-margin);
+    padding: var(--global-padding);
+    border: 2px solid yellow;
+    border-radius: var(--global-radius);
 }
 
 div {
-    margin: 50px;
-    padding: 20px;
-    border: 2px solid yellow;
     color: lime;
+    margin: var(--global-margin);
+    padding: var(--global-padding);
+    border: 2px solid yellow;
+    border-radius: var(--global-radius);
 }
+
