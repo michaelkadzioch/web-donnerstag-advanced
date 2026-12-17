@@ -28,7 +28,7 @@ h1 {
 
 div {
     color: lime;
-    margin: var(--global-margin);
+    margin: calc(var(--global-margin) + 12px);
     padding: var(--global-padding);
     border: 2px solid yellow;
     border-radius: var(--global-radius);
